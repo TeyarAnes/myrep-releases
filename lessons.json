@@ -15,6 +15,24 @@
     { "id": "exercise-add", "url": "https://youtu.be/-0ciAe6ZcTk" },
     { "id": "exercise-bulk", "url": "https://youtu.be/Jf-LpY28BqI" },
     { "id": "foods-library", "url": "https://youtu.be/eE98nTuaTdQ" },
-    { "id": "feedback-report", "url": "https://youtu.be/rl8-jmh2tJ8" }
-  ]
+    { "id": "feedback-report", "url": "https://youtu.be/rl8-jmh2tJ8" },
+    { "id": "ai-agent", "title": "المساعد الذكي — الجزء 1: بناء برنامج التدريب", "fr": "Assistant IA — partie 1 : le programme d’entraînement", "desc": "اكتب طلبك بنص بسيط، راجع أيام التدريب في المربعات، ثم وافق على البرنامج أو عدّله (بالرصيد).", "url": "https://youtu.be/n1j5RuZcd_s", "duration": "", "new": true, "order": 10 },
+    { "id": "ai-nutrition", "section": "smart", "requires": "nutrition", "title": "المساعد الذكي — الجزء 2: بناء البرنامج الغذائي", "fr": "Assistant IA — partie 2 : le programme nutritionnel", "desc": "بناء خطة التغذية بالمساعد وتعديلها (بالرصيد).", "url": "https://youtu.be/G_J3Pa_7XUA", "duration": "", "new": true, "order": 12 },
+    { "id": "ai-chat", "section": "smart", "title": "المساعد الذكي: المحادثة والأسئلة", "fr": "Assistant IA — la conversation et les questions", "desc": "اسأل المساعد عن التدريب والتغذية: 100 سؤال مجاني كل شهر.", "url": "https://youtu.be/Sks9ZJpPcNU", "duration": "", "new": true, "order": 14 },
+    { "id": "coach-link", "title": "الرابط القصير ورابطك الشخصي", "desc": "احجز اسمك.coachlink.site، وكل رابط ترسله لمتدربيك يصير قصيراً باسمك.", "url": "https://youtu.be/7JCFGiJL4jU", "duration": "", "new": true, "order": 20 },
+    { "id": "sales-page", "title": "صفحة البيع", "desc": "صفحة بيع خاصة باسمك: عروضك ونتائج متدربيك، والزبائن يطلبون مباشرة (Elite).", "url": "https://youtu.be/Z7Iy-GpyIM8", "duration": "", "new": true, "order": 30 },
+    { "id": "intake-form-140", "url": "https://youtu.be/IdBHxPsIfL4", "duration": "" },
+    { "id": "nutrition-140", "url": "https://youtu.be/ZdrMSxhnM90", "duration": "" }
+  ],
+  "whatsnew": {
+    "ai": "ai-agent",
+    "aiLite": "ai-agent",
+    "general": "ai-chat",
+    "credits": "",
+    "followUp": "intake-form-140",
+    "coachLink": "coach-link",
+    "sales": "sales-page",
+    "eliteCredits": "",
+    "nutrition": "nutrition-140"
+  }
 }
